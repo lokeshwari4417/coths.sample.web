@@ -1,4 +1,4 @@
-# Urban Threads
+cloth sample website
 
 A responsive, luxury fashion e-commerce landing page built with plain HTML, CSS, and vanilla JavaScript — no frameworks, no build step.
 
@@ -116,4 +116,5 @@ Latest versions of Chrome, Firefox, Safari, and Edge. Uses `IntersectionObserver
 ## License
 
 Free to use and modify for personal or commercial projects.
+
 ===================================================================================================
