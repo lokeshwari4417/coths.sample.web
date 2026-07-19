@@ -1,0 +1,118 @@
+# Urban Threads
+
+A responsive, luxury fashion e-commerce landing page built with plain HTML, CSS, and vanilla JavaScript — no frameworks, no build step.
+
+**Live demo:** _add your Vercel URL here after deploying_
+
+![Theme](https://img.shields.io/badge/theme-modern%20luxury-D4AF37) ![No Framework](https://img.shields.io/badge/stack-HTML%20%2F%20CSS%20%2F%20JS-111111)
+
+---
+
+## Overview
+
+Urban Threads is a single-page storefront concept for a modern, minimal, luxury fashion brand. It includes a full shopping-style front end — product browsing, filtering, cart, wishlist, quick view, and more — all powered by static data and vanilla JavaScript, so it runs anywhere without a server or database.
+
+## Features
+
+- Sticky, scroll-aware navigation bar with active-link highlighting
+- Mobile hamburger menu
+- Full-screen hero banner with animated background zoom
+- Animated stat counters
+- Category grid (Men / Women / Shoes / Accessories)
+- Filterable product grid with:
+  - Discount badges, star ratings, hover image swap
+  - Wishlist toggle
+  - Quick View modal with size selector
+  - Add-to-cart animation + toast notifications
+- Slide-out cart drawer with quantity controls and running subtotal
+- Live search box
+- Sale banner with a real-time countdown timer
+- Auto-playing trending products slider (with manual prev/next controls)
+- Instagram-style gallery
+- Customer testimonials
+- FAQ accordion
+- Newsletter and contact forms with client-side validation
+- Dark mode toggle
+- Scroll-to-top button, fade-in-on-scroll animations, button ripple effects
+- Fully responsive: desktop, tablet, and mobile
+
+## Tech Stack
+
+- **HTML5** — semantic markup
+- **CSS3** — custom properties (design tokens), Flexbox, Grid, no preprocessor
+- **JavaScript (ES6+)** — no dependencies or frameworks
+- **Google Fonts** — Poppins
+- **Font Awesome** (CDN) — icons
+
+## Project Structure
+
+```
+urban-threads/
+├── index.html      # Page markup and structure
+├── style.css        # All styling, design tokens, responsive rules
+├── script.js         # All interactivity (cart, filters, slider, forms, etc.)
+└── README.md
+```
+
+## Getting Started
+
+### Option A — just open it
+Double-click `index.html`, or from a terminal:
+```bash
+# macOS
+open index.html
+
+# Windows
+start index.html
+```
+
+### Option B — run a local server (recommended)
+Some browsers restrict relative asset loading when opening files directly, so a local server is more reliable:
+
+```bash
+# Python 3
+python -m http.server 5500
+# then visit http://localhost:5500
+
+# or with Node
+npx serve .
+```
+
+> **Note:** Fonts and icons load from Google Fonts and Font Awesome CDNs, so an internet connection is required for the page to render as intended.
+
+## Deployment
+
+### GitHub
+```bash
+git init
+git add .
+git commit -m "Initial commit: Urban Threads site"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/urban-threads.git
+git push -u origin main
+```
+
+### Vercel
+Using the CLI:
+```bash
+npm install -g vercel
+vercel login
+vercel --prod
+```
+Or via the dashboard: **vercel.com → Add New Project → import this GitHub repo → Framework Preset: Other → Deploy.**
+
+No build command or environment variables are needed — it's a static site.
+
+## Customization
+
+- **Colors / spacing / type scale** — edit the CSS custom properties at the top of `style.css` under `:root`.
+- **Products** — edit the `PRODUCTS` array at the top of `script.js`; each entry drives the product grid, filters, search, and quick view automatically.
+- **Copy & images** — edit directly in `index.html`.
+
+## Browser Support
+
+Latest versions of Chrome, Firefox, Safari, and Edge. Uses `IntersectionObserver` and CSS custom properties, both widely supported in modern browsers.
+
+## License
+
+Free to use and modify for personal or commercial projects.
