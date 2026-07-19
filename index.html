@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Threads — Premium Fashion Collection 2026</title>
+<meta name="description" content="Urban Threads: Modern, minimal, luxury fashion for men and women.">
+
+<!-- Google Font: Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__mark">
+    <span>U</span><span>T</span>
+  </div>
+  <div class="loader__thread"></div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#home" class="navbar__logo">Urban<span>Threads</span></a>
+
+    <nav class="navbar__nav" id="navbarNav">
+      <ul class="navbar__links">
+        <li><a href="#home" class="nav-link active-link">Home</a></li>
+        <li><a href="#shop" class="nav-link">Shop</a></li>
+        <li><a href="#arrivals" class="nav-link">New Arrivals</a></li>
+        <li><a href="#men" class="nav-link" data-filter="Men">Men</a></li>
+        <li><a href="#women" class="nav-link" data-filter="Women">Women</a></li>
+        <li><a href="#accessories" class="nav-link" data-filter="Accessories">Accessories</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="navbar__actions">
+      <button class="icon-btn" id="darkModeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="icon-btn" id="searchToggle" aria-label="Search" title="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <button class="icon-btn" id="cartToggle" aria-label="Cart" title="Cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="btn btn--outline btn--sm" id="loginBtn">Login</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Search Box -->
+  <div class="search-panel" id="searchPanel">
+    <div class="search-panel__inner">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="searchInput" placeholder="Search for jackets, dresses, sneakers…">
+      <button class="icon-btn" id="searchClose" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</header>
+
+<!-- Mobile nav overlay -->
+<div class="mobile-nav" id="mobileNav">
+  <ul>
+    <li><a href="#home" class="nav-link">Home</a></li>
+    <li><a href="#shop" class="nav-link">Shop</a></li>
+    <li><a href="#arrivals" class="nav-link">New Arrivals</a></li>
+    <li><a href="#men" class="nav-link">Men</a></li>
+    <li><a href="#women" class="nav-link">Women</a></li>
+    <li><a href="#accessories" class="nav-link">Accessories</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+</div>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero__bg">
+    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1920&auto=format&fit=crop" alt="Model wearing a premium Urban Threads outfit">
+    <div class="hero__overlay"></div>
+  </div>
+  <div class="hero__thread" aria-hidden="true"></div>
+  <div class="hero__content fade-up">
+    <p class="eyebrow">Urban Threads · Est. 2026</p>
+    <h1 class="hero__title">Discover<br>Your <span>Style</span></h1>
+    <p class="hero__subtitle">Premium Fashion Collection 2026</p>
+    <div class="hero__actions">
+      <a href="#arrivals" class="btn btn--gold">Shop Now</a>
+      <a href="#about-strip" class="btn btn--ghost">Learn More</a>
+    </div>
+  </div>
+  <a href="#categories" class="hero__scroll" aria-label="Scroll down"><i class="fa-solid fa-chevron-down"></i></a>
+</section>
+
+<!-- Stats strip -->
+<section class="stats" id="about-strip">
+  <div class="stat"><span class="stat__num" data-count="12000">0</span><span class="stat__label">Happy Customers</span></div>
+  <div class="stat"><span class="stat__num" data-count="480">0</span><span class="stat__label">Curated Styles</span></div>
+  <div class="stat"><span class="stat__num" data-count="35">0</span><span class="stat__label">Countries Shipped</span></div>
+  <div class="stat"><span class="stat__num" data-count="99">0</span><span class="stat__label">% Satisfaction</span></div>
+</section>
+
+<!-- ================= FEATURED CATEGORIES ================= -->
+<section class="section categories" id="categories">
+  <div class="section__head fade-up">
+    <p class="eyebrow">Shop by Category</p>
+    <h2>Featured Categories</h2>
+  </div>
+  <div class="thread-divider" aria-hidden="true"></div>
+
+  <div class="category-grid">
+    <article class="category-card fade-up">
+      <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?q=80&w=900&auto=format&fit=crop" alt="Men's collection">
+      <div class="category-card__body">
+        <h3>Men</h3>
+        <a href="#shop" class="btn btn--line" data-filter="Men">Explore</a>
+      </div>
+    </article>
+    <article class="category-card fade-up">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=900&auto=format&fit=crop" alt="Women's collection">
+      <div class="category-card__body">
+        <h3>Women</h3>
+        <a href="#shop" class="btn btn--line" data-filter="Women">Explore</a>
+      </div>
+    </article>
+    <article class="category-card fade-up">
+      <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=900&auto=format&fit=crop" alt="Shoes collection">
+      <div class="category-card__body">
+        <h3>Shoes</h3>
+        <a href="#shop" class="btn btn--line" data-filter="Shoes">Explore</a>
+      </div>
+    </article>
+    <article class="category-card fade-up">
+      <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?q=80&w=900&auto=format&fit=crop" alt="Accessories collection">
+      <div class="category-card__body">
+        <h3>Accessories</h3>
+        <a href="#shop" class="btn btn--line" data-filter="Accessories">Explore</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= NEW ARRIVALS ================= -->
+<section class="section arrivals" id="arrivals">
+  <div class="section__head fade-up">
+    <p class="eyebrow">Just In</p>
+    <h2>New Arrivals</h2>
+  </div>
+  <div class="thread-divider" aria-hidden="true"></div>
+
+  <div class="filter-bar" id="shop">
+    <button class="filter-btn active" data-filter="All">All</button>
+    <button class="filter-btn" data-filter="Men">Men</button>
+    <button class="filter-btn" data-filter="Women">Women</button>
+    <button class="filter-btn" data-filter="Shoes">Shoes</button>
+    <button class="filter-btn" data-filter="Accessories">Accessories</button>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<!-- ================= SPECIAL OFFER BANNER ================= -->
+<section class="offer-banner fade-up">
+  <div class="offer-banner__thread" aria-hidden="true"></div>
+  <div class="offer-banner__content">
+    <p class="eyebrow eyebrow--light">Limited Time</p>
+    <h2>Summer Sale Up To <span>50% OFF</span></h2>
+    <div class="countdown" id="countdown">
+      <div><span id="cd-days">00</span><small>Days</small></div>
+      <div><span id="cd-hours">00</span><small>Hours</small></div>
+      <div><span id="cd-mins">00</span><small>Mins</small></div>
+      <div><span id="cd-secs">00</span><small>Secs</small></div>
+    </div>
+    <a href="#arrivals" class="btn btn--gold">Shop Collection</a>
+  </div>
+</section>
+
+<!-- ================= TRENDING SLIDER ================= -->
+<section class="section trending">
+  <div class="section__head fade-up">
+    <p class="eyebrow">Trending Now</p>
+    <h2>Trending Products</h2>
+  </div>
+  <div class="thread-divider" aria-hidden="true"></div>
+
+  <div class="slider" id="trendingSlider">
+    <button class="slider__btn slider__btn--prev" id="sliderPrev" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+    <div class="slider__track" id="sliderTrack">
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=1400&auto=format&fit=crop" alt="Trending jackets">
+        <div class="slide__caption"><span>01</span><h3>Trending Jackets</h3><p>Structured silhouettes for the season ahead.</p></div>
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=1400&auto=format&fit=crop" alt="Trending hoodies">
+        <div class="slide__caption"><span>02</span><h3>Trending Hoodies</h3><p>Everyday comfort, elevated with premium fleece.</p></div>
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1400&auto=format&fit=crop" alt="Trending jeans">
+        <div class="slide__caption"><span>03</span><h3>Trending Jeans</h3><p>Tailored denim cut for a clean, modern line.</p></div>
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=1400&auto=format&fit=crop" alt="Trending sneakers">
+        <div class="slide__caption"><span>04</span><h3>Trending Sneakers</h3><p>Minimal uppers, maximal comfort underfoot.</p></div>
+      </div>
+    </div>
+    <button class="slider__btn slider__btn--next" id="sliderNext" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="slider__dots" id="sliderDots"></div>
+  </div>
+</section>
+
+<!-- ================= INSTAGRAM GALLERY ================= -->
+<section class="section instagram">
+  <div class="section__head fade-up">
+    <p class="eyebrow">@urbanthreads</p>
+    <h2>Follow Our Style</h2>
+  </div>
+  <div class="insta-grid">
+    <a class="insta-item" href="#"><img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?q=80&w=500&auto=format&fit=crop" alt="Instagram post"><i class="fa-brands fa-instagram"></i></a>
+    <a class="insta-item" href="#"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=500&auto=format&fit=crop" alt="Instagram post"><i class="fa-brands fa-instagram"></i></a>
+    <a class="insta-item" href="#"><img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=500&auto=format&fit=crop" alt="Instagram post"><i class="fa-brands fa-instagram"></i></a>
+    <a class="insta-item" href="#"><img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=500&auto=format&fit=crop" alt="Instagram post"><i class="fa-brands fa-instagram"></i></a>
+    <a class="insta-item" href="#"><img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?q=80&w=500&auto=format&fit=crop" alt="Instagram post"><i class="fa-brands fa-instagram"></i></a>
+    <a class="insta-item" href="#"><img src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?q=80&w=500&auto=format&fit=crop" alt="Instagram post"><i class="fa-brands fa-instagram"></i></a>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="section reviews">
+  <div class="section__head fade-up">
+    <p class="eyebrow">Testimonials</p>
+    <h2>Customer Reviews</h2>
+  </div>
+  <div class="thread-divider" aria-hidden="true"></div>
+
+  <div class="review-grid">
+    <article class="review-card fade-up">
+      <div class="review-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+      <p class="review-card__text">"The tailoring is impeccable and delivery was faster than I expected. Urban Threads is now my go-to for everything smart-casual."</p>
+      <div class="review-card__person">
+        <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=200&auto=format&fit=crop" alt="Portrait of customer Aarav Mehta">
+        <div><strong>Aarav Mehta</strong><span>Verified Buyer</span></div>
+      </div>
+    </article>
+    <article class="review-card fade-up">
+      <div class="review-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star-half-stroke"></i></div>
+      <p class="review-card__text">"Beautiful fabrics and the fit runs true to size. The gold detailing on the packaging alone feels premium."</p>
+      <div class="review-card__person">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" alt="Portrait of customer Sophia Lane">
+        <div><strong>Sophia Lane</strong><span>Verified Buyer</span></div>
+      </div>
+    </article>
+    <article class="review-card fade-up">
+      <div class="review-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+      <p class="review-card__text">"Customer support helped me exchange a size within minutes. It's rare to see this level of care from an online store."</p>
+      <div class="review-card__person">
+        <img src="https://images.unsplash.com/photo-1614283233556-f35b0c801ef1?q=80&w=200&auto=format&fit=crop" alt="Portrait of customer Daniel Osei">
+        <div><strong>Daniel Osei</strong><span>Verified Buyer</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section faq">
+  <div class="section__head fade-up">
+    <p class="eyebrow">Good to Know</p>
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="thread-divider" aria-hidden="true"></div>
+
+  <div class="accordion" id="accordion">
+    <div class="accordion__item">
+      <button class="accordion__trigger">What is your return policy? <i class="fa-solid fa-plus"></i></button>
+      <div class="accordion__panel"><p>Unworn items can be returned within 30 days of delivery for a full refund to your original payment method.</p></div>
+    </div>
+    <div class="accordion__item">
+      <button class="accordion__trigger">How long does shipping take? <i class="fa-solid fa-plus"></i></button>
+      <div class="accordion__panel"><p>Standard shipping takes 3–5 business days domestically and 7–14 days internationally.</p></div>
+    </div>
+    <div class="accordion__item">
+      <button class="accordion__trigger">Do you offer size exchanges? <i class="fa-solid fa-plus"></i></button>
+      <div class="accordion__panel"><p>Yes, free size exchanges are available within 30 days, subject to stock availability.</p></div>
+    </div>
+    <div class="accordion__item">
+      <button class="accordion__trigger">Is international shipping available? <i class="fa-solid fa-plus"></i></button>
+      <div class="accordion__panel"><p>We ship to over 35 countries. Duties and taxes are calculated at checkout.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter">
+  <div class="newsletter__thread" aria-hidden="true"></div>
+  <p class="eyebrow eyebrow--light">Join the List</p>
+  <h2>Stay Updated</h2>
+  <p class="newsletter__sub">Be the first to hear about new drops, private sales, and styling edits.</p>
+  <form class="newsletter__form" id="newsletterForm" novalidate>
+    <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+    <button type="submit" class="btn btn--gold">Subscribe</button>
+  </form>
+  <p class="newsletter__msg" id="newsletterMsg" role="status"></p>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact" id="contact">
+  <div class="section__head fade-up">
+    <p class="eyebrow">Get in Touch</p>
+    <h2>Contact Us</h2>
+  </div>
+  <div class="thread-divider" aria-hidden="true"></div>
+
+  <div class="contact-wrap">
+    <form class="contact-form fade-up" id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="cName">Full Name</label>
+          <input type="text" id="cName" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="cEmail">Email Address</label>
+          <input type="email" id="cEmail" required>
+          <span class="error-msg"></span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="cSubject">Subject</label>
+        <input type="text" id="cSubject" required>
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="cMessage">Message</label>
+        <textarea id="cMessage" rows="5" required></textarea>
+        <span class="error-msg"></span>
+      </div>
+      <button type="submit" class="btn btn--dark">Send Message</button>
+      <p class="contact-form__msg" id="contactMsg" role="status"></p>
+    </form>
+
+    <div class="contact-info fade-up">
+      <div class="contact-info__item"><i class="fa-solid fa-location-dot"></i><div><strong>Flagship Store</strong><p>221 Runway Avenue, New York, NY</p></div></div>
+      <div class="contact-info__item"><i class="fa-solid fa-phone"></i><div><strong>Call Us</strong><p>+1 (555) 019‑2026</p></div></div>
+      <div class="contact-info__item"><i class="fa-solid fa-envelope"></i><div><strong>Email</strong><p>hello@urbanthreads.com</p></div></div>
+      <div class="contact-info__socials">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <a href="#home" class="navbar__logo">Urban<span>Threads</span></a>
+      <p>Modern, minimal, luxury fashion — designed for the way you actually live.</p>
+      <div class="footer__socials">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Sustainability</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Shipping Info</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#men">Men</a></li>
+        <li><a href="#women">Women</a></li>
+        <li><a href="#accessories">Accessories</a></li>
+        <li><a href="#arrivals">New Arrivals</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>&copy; <span id="year"></span> Urban Threads. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ================= CART DRAWER ================= -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-drawer__head">
+    <h3>Your Bag</h3>
+    <button class="icon-btn" id="cartClose" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="cart-drawer__items" id="cartItems">
+    <p class="cart-empty" id="cartEmpty">Your bag is empty. Start adding pieces you love.</p>
+  </div>
+  <div class="cart-drawer__footer">
+    <div class="cart-drawer__total"><span>Subtotal</span><strong id="cartTotal">$0.00</strong></div>
+    <button class="btn btn--gold btn--full">Checkout</button>
+  </div>
+</aside>
+
+<!-- ================= QUICK VIEW MODAL ================= -->
+<div class="modal-overlay" id="quickViewOverlay">
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-label="Quick view">
+    <button class="icon-btn modal__close" id="quickViewClose" aria-label="Close quick view"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal__body" id="quickViewBody"><!-- populated by JS --></div>
+  </div>
+</div>
+
+<!-- ================= TOASTS ================= -->
+<div class="toast" id="toast"></div>
+
+<!-- ================= SCROLL TO TOP ================= -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
